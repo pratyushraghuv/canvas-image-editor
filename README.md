@@ -75,9 +75,8 @@ This project allows users to upload an image, apply real-time filters, use prese
 
 ## 🧑‍💻 Author
 
-**Your Name**  
-- GitHub: (your profile link)
-- LinkedIn: (optional)
+- Name: Pratyush Raghuvanshi 
+- GitHub: https://github.com/pratyushraghuv
 
 ---
 
